@@ -5286,5 +5286,13 @@
     "failed": 0,
     "timeouts": 0,
     "outage": false
+  },
+  {
+    "timestamp": "2026-12-24T11:22:42.170Z",
+    "total": 260,
+    "passed": 0,
+    "failed": 260,
+    "timeouts": 0,
+    "outage": false
   }
 ]
