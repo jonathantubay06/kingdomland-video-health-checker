@@ -1,2095 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15T12:40:14.422Z",
-    "total": 260,
-    "passed": 260,
-    "failed": 0,
-    "timeouts": 0,
-    "avgLoadTimeMs": 4152,
-    "videos": [
-      {
-        "title": "Kids Black History: Mae Jemison",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4758,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Mary Jackson",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3735,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Matthew Henson Arctic Explorer",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4430,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: The Slowest Animals in Africa",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4411,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Marine Big 5",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4218,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Dorothy Vaughan",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3660,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Garrett Morgan",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3871,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Guion Bluford",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3634,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Charles Henry Turner Zoologist",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3848,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Black Inventors",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3526,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Black Female Inventors",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3893,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Black Poets",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3529,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Bessie Coleman",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3867,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: African Kingdoms",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3677,
-        "error": ""
-      },
-      {
-        "title": "Kids Black History: Africa's Fastest Animals",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4060,
-        "error": ""
-      },
-      {
-        "title": "Little Ninja Listening Ninja",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4277,
-        "error": ""
-      },
-      {
-        "title": "Little Ninja Frustrated Ninja",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3925,
-        "error": ""
-      },
-      {
-        "title": "Little Ninja Anxious Ninja",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4170,
-        "error": ""
-      },
-      {
-        "title": "Little Ninja Growth Ninja",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4189,
-        "error": ""
-      },
-      {
-        "title": "Little Ninja Calm Ninja",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4544,
-        "error": ""
-      },
-      {
-        "title": "Little Ninja Positive Ninja",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4364,
-        "error": ""
-      },
-      {
-        "title": "Little Ninja Feelings Ninja",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4621,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Give Me a Smile",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3988,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Jesus Loves Me This I Know",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4141,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words God Made The Fishes",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4976,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4553,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Soap Soap Soap",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4325,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Walking with Jesus",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4011,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words A Slave In Egypt",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4839,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Great Big God",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4430,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Hallelujah",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4349,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words I Am So Happy",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4377,
-        "error": ""
-      },
-      {
-        "title": "Poof!",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4194,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4260,
-        "error": ""
-      },
-      {
-        "title": "Music for Learn",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3568,
-        "error": ""
-      },
-      {
-        "title": "Music for Faith",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3435,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 1",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4515,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Little Flower & Little Soldier",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4916,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Inside Outside High And Low",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 5122,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Peter, James and John In a Sailboat",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4858,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Pillar Of Salt",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3919,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Joshua Fought The Battle Of Jericho",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4254,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Father Abraham",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 5166,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Miriam Danced",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3948,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Knock Knock Knock",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4361,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Hello",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4021,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Arky Arky Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 5230,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Zacchaeus Was a Wee Little Man",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3989,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words He's Got the Whole World in His Hands",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4658,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Joy, Joy, Joy",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4816,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words God Is So Good",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4188,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words When The Spirit Of The Lord",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4737,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Oh How I Love Jesus",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4679,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Deep And Wide",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4686,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Little Crooked Man",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4492,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Happy Is the Home",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4100,
-        "error": ""
-      },
-      {
-        "title": "Three Little Words Every Move I Make",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4266,
-        "error": ""
-      },
-      {
-        "title": "Bible in Clay: Feeding 5,000",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3896,
-        "error": ""
-      },
-      {
-        "title": "Big History: Duke Ellington",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4103,
-        "error": ""
-      },
-      {
-        "title": "Big History: Madam CJ Walker",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4211,
-        "error": ""
-      },
-      {
-        "title": "Bible In Clay: The Burning Bush",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4535,
-        "error": ""
-      },
-      {
-        "title": "Big History: Ruby Bridges",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 5328,
-        "error": ""
-      },
-      {
-        "title": "Spark Lab: Where Puddles Go",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4043,
-        "error": ""
-      },
-      {
-        "title": "Spark Lab: Why Towers Fall",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3757,
-        "error": ""
-      },
-      {
-        "title": "AlphaBots Letter D",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4132,
-        "error": ""
-      },
-      {
-        "title": "Memory Man Episode 1",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4401,
-        "error": ""
-      },
-      {
-        "title": "Bible Trivia: Daniel and The Lions Den",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3614,
-        "error": ""
-      },
-      {
-        "title": "Big History: Jackie Robinson",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4343,
-        "error": ""
-      },
-      {
-        "title": "Night Time Prayer Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3230,
-        "error": ""
-      },
-      {
-        "title": "God’s Creation: Eagles",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4716,
-        "error": ""
-      },
-      {
-        "title": "Bible Explained: The Walls of Jericho",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4788,
-        "error": ""
-      },
-      {
-        "title": "The Bible Explained: Noah’s Ark",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4426,
-        "error": ""
-      },
-      {
-        "title": "Big History: Albert Einstein",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3419,
-        "error": ""
-      },
-      {
-        "title": "The Joseph Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4082,
-        "error": ""
-      },
-      {
-        "title": "Daniel in the Den Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4419,
-        "error": ""
-      },
-      {
-        "title": "The Bible Explained: The Joseph Story",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4618,
-        "error": ""
-      },
-      {
-        "title": "Bible Trivia: Noah and The Ark",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4166,
-        "error": ""
-      },
-      {
-        "title": "God’s Creation: The Octopus",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3981,
-        "error": ""
-      },
-      {
-        "title": "The Bible Explained: The Gospels",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4434,
-        "error": ""
-      },
-      {
-        "title": "God’s Creation: The Horse",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4049,
-        "error": ""
-      },
-      {
-        "title": "God’s Creation: The Giraffe",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4705,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Trailer",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4955,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 1 Trailer",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4296,
-        "error": ""
-      },
-      {
-        "title": "God's Creation: Polar Bears",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4726,
-        "error": ""
-      },
-      {
-        "title": "God’s Creation: Penguins",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4383,
-        "error": ""
-      },
-      {
-        "title": "Gods Creation: Dolphins",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4467,
-        "error": ""
-      },
-      {
-        "title": "What Jesus Does",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3842,
-        "error": ""
-      },
-      {
-        "title": "The Miracle Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4024,
-        "error": ""
-      },
-      {
-        "title": "The Book of Exodus Explained",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4479,
-        "error": ""
-      },
-      {
-        "title": "The Book Of Genesis Explained",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4048,
-        "error": ""
-      },
-      {
-        "title": "How To Talk to Jesus",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3823,
-        "error": ""
-      },
-      {
-        "title": "Jonah Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4392,
-        "error": ""
-      },
-      {
-        "title": "Bible In Clay: Creation",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3754,
-        "error": ""
-      },
-      {
-        "title": "Animal Parade",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4126,
-        "error": ""
-      },
-      {
-        "title": "Dr. Martin Luther King Jr.",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4514,
-        "error": ""
-      },
-      {
-        "title": "Rosa Parks",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3827,
-        "error": ""
-      },
-      {
-        "title": "Count Some More",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4436,
-        "error": ""
-      },
-      {
-        "title": "The Eagle",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4330,
-        "error": ""
-      },
-      {
-        "title": "The Ocean",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3922,
-        "error": ""
-      },
-      {
-        "title": "Who is Jesus",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4233,
-        "error": ""
-      },
-      {
-        "title": "The Birds Job",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4906,
-        "error": ""
-      },
-      {
-        "title": "Psalms 23",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4294,
-        "error": ""
-      },
-      {
-        "title": "The Lion's Power",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4314,
-        "error": ""
-      },
-      {
-        "title": "Quick Math",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4278,
-        "error": ""
-      },
-      {
-        "title": "Little Lights Big God",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4169,
-        "error": ""
-      },
-      {
-        "title": "God Loves Me",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4600,
-        "error": ""
-      },
-      {
-        "title": "Fish Shapes",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3912,
-        "error": ""
-      },
-      {
-        "title": "The Elephant",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4265,
-        "error": ""
-      },
-      {
-        "title": "The Bird With Courage",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3148,
-        "error": ""
-      },
-      {
-        "title": "Bible in Clay: The Fiery Furnace",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4692,
-        "error": ""
-      },
-      {
-        "title": "Bible In Clay: David and Goliath",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4732,
-        "error": ""
-      },
-      {
-        "title": "Bible in Clay: Daniel and The Lions Den",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3475,
-        "error": ""
-      },
-      {
-        "title": "GREAT GOD",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3513,
-        "error": ""
-      },
-      {
-        "title": "Shape Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4705,
-        "error": ""
-      },
-      {
-        "title": "Behave In School",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3980,
-        "error": ""
-      },
-      {
-        "title": "Animal Groove",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3305,
-        "error": ""
-      },
-      {
-        "title": "H3 Whoa Challenge",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3712,
-        "error": ""
-      },
-      {
-        "title": "H3 Windshield",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4311,
-        "error": ""
-      },
-      {
-        "title": "H3 Teacher",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4175,
-        "error": ""
-      },
-      {
-        "title": "H3 Smile Kids",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4659,
-        "error": ""
-      },
-      {
-        "title": "H3 Ring Around The Rosey",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4277,
-        "error": ""
-      },
-      {
-        "title": "H3 Focused And Ready To Learn",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4403,
-        "error": ""
-      },
-      {
-        "title": "H3 Champion",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4185,
-        "error": ""
-      },
-      {
-        "title": "H3 Bubble Head",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4169,
-        "error": ""
-      },
-      {
-        "title": "H3 Born to Be Wild",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4417,
-        "error": ""
-      },
-      {
-        "title": "Little Light",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3756,
-        "error": ""
-      },
-      {
-        "title": "He Loves Me",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4225,
-        "error": ""
-      },
-      {
-        "title": "H3 Stretching 5",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3791,
-        "error": ""
-      },
-      {
-        "title": "H3 Stretching 4",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3564,
-        "error": ""
-      },
-      {
-        "title": "H3 Stretching 3",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3755,
-        "error": ""
-      },
-      {
-        "title": "H3 Stretching 2",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3816,
-        "error": ""
-      },
-      {
-        "title": "Wake Up Kid",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4086,
-        "error": ""
-      },
-      {
-        "title": "Fire Safety School Drills",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3963,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Joy of Learning",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4293,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Learning is Fun",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4425,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Easter Episode",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4123,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 9 Meet Jesus Part 2",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4625,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 8 Meet Jesus Part 1",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4163,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 7 Noah Part 2",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3858,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 6 Noah Part 1",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3667,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Christmas Episode",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4020,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 5 Three Hebrew Boys",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3882,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Musical Chairs",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4591,
-        "error": ""
-      },
-      {
-        "title": "12th Street",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4508,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Transformations",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3901,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 12 Jonah and the Whale",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4599,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 11 Jonah and the Whale",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4398,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 20 Paul and Saul",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4682,
-        "error": ""
-      },
-      {
-        "title": "Easter",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 5250,
-        "error": ""
-      },
-      {
-        "title": "Jesus Miracle",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4070,
-        "error": ""
-      },
-      {
-        "title": "John the Baptist",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3452,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 13 Daniel and The Lions Den",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4059,
-        "error": ""
-      },
-      {
-        "title": "Kembe Sight Words Part 1",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4065,
-        "error": ""
-      },
-      {
-        "title": "Measure Area and Volume",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3571,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Strut Your Stuff",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4239,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Music Video",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4708,
-        "error": ""
-      },
-      {
-        "title": "Gabby Galactic Fire Cats Safety",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4071,
-        "error": ""
-      },
-      {
-        "title": "Gabby Action Short",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3734,
-        "error": ""
-      },
-      {
-        "title": "Kembe Tries Playing",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4146,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Count to 20",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4741,
-        "error": ""
-      },
-      {
-        "title": "Gabby Globber (GG) Counting by 5s and 10s",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4619,
-        "error": ""
-      },
-      {
-        "title": "Gabby Globber (GG) Counts by 5s",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4688,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Grandpa Moses",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3779,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Grandpa David",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3540,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Grandpa Hebrew Brothers",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4395,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light A Rotten Day: Finding Joy in God",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3834,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Grandpa 10 Commandments",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3802,
-        "error": ""
-      },
-      {
-        "title": "H3 5 Vowels",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4173,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Alphabet Song",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4457,
-        "error": ""
-      },
-      {
-        "title": "Disagreement of Occupations | ABCs",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3804,
-        "error": ""
-      },
-      {
-        "title": "Gabby Globber (GG) Planets",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3557,
-        "error": ""
-      },
-      {
-        "title": "12th Street Counting By 3s",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4009,
-        "error": ""
-      },
-      {
-        "title": "12th Street Counting By 2s",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4243,
-        "error": ""
-      },
-      {
-        "title": "12th Street Counting by 2s and 3s",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3562,
-        "error": ""
-      },
-      {
-        "title": "Kembe Water Cycles",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4751,
-        "error": ""
-      },
-      {
-        "title": "Kembe How Money Works",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3913,
-        "error": ""
-      },
-      {
-        "title": "Wiggle",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3944,
-        "error": ""
-      },
-      {
-        "title": "Row Your Boat",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4004,
-        "error": ""
-      },
-      {
-        "title": "Mary Had a Little Lamb",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4060,
-        "error": ""
-      },
-      {
-        "title": "Ini Mini Miny Mo",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3926,
-        "error": ""
-      },
-      {
-        "title": "Clap Your Hands",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3910,
-        "error": ""
-      },
-      {
-        "title": "Basketball",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3828,
-        "error": ""
-      },
-      {
-        "title": "Baby Shark",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4576,
-        "error": ""
-      },
-      {
-        "title": "Believe",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4682,
-        "error": ""
-      },
-      {
-        "title": "Affirmation",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4299,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Pause Dance",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3592,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Cross the Road",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4293,
-        "error": ""
-      },
-      {
-        "title": "Sound it Out",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3821,
-        "error": ""
-      },
-      {
-        "title": "School time Litty",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4210,
-        "error": ""
-      },
-      {
-        "title": "Rain Rain Go Away",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3933,
-        "error": ""
-      },
-      {
-        "title": "Mr. Prather Days of the Week",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4574,
-        "error": ""
-      },
-      {
-        "title": "Make it Out",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4898,
-        "error": ""
-      },
-      {
-        "title": "Mental Health and God",
-        "section": "Life Skills",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4317,
-        "error": ""
-      },
-      {
-        "title": "Down In My Heart",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3926,
-        "error": ""
-      },
-      {
-        "title": "Love",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4714,
-        "error": ""
-      },
-      {
-        "title": "Faithfulness",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3853,
-        "error": ""
-      },
-      {
-        "title": "Goodness",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4017,
-        "error": ""
-      },
-      {
-        "title": "Gentleness",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3513,
-        "error": ""
-      },
-      {
-        "title": "Introduction Bible Fruits of Virtue",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4084,
-        "error": ""
-      },
-      {
-        "title": "In His Hand",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3668,
-        "error": ""
-      },
-      {
-        "title": "Moses",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4206,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 19 Paul and Saul",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4133,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 17 Zacchaeus",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3773,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 16 Adam and Eve",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3943,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 15 Creation",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4750,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Season 2 Episode 14 Daniel and The Lions Den",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4567,
-        "error": ""
-      },
-      {
-        "title": "Noah",
-        "section": "Bible Adventures",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4450,
-        "error": ""
-      },
-      {
-        "title": "Kids Just Want to Have Fun",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4093,
-        "error": ""
-      },
-      {
-        "title": "Ice Cream Truck",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3925,
-        "error": ""
-      },
-      {
-        "title": "Mr. Prather Days and Months",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4171,
-        "error": ""
-      },
-      {
-        "title": "Mr. Prather Opposites",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4344,
-        "error": ""
-      },
-      {
-        "title": "MFT Loopty Loo",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3642,
-        "error": ""
-      },
-      {
-        "title": "MFT Colors of the Rainbow",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4153,
-        "error": ""
-      },
-      {
-        "title": "Unicatz Homie Big Surprise",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4607,
-        "error": ""
-      },
-      {
-        "title": "I'm a Princess | Sing-a-long",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3810,
-        "error": ""
-      },
-      {
-        "title": "I want to See My Friends | Sing-a-long",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3694,
-        "error": ""
-      },
-      {
-        "title": "Great | Sing-a-long",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4142,
-        "error": ""
-      },
-      {
-        "title": "Grandmama | Sing-a-long",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3793,
-        "error": ""
-      },
-      {
-        "title": "Good Vibes | Sing-a-long",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3978,
-        "error": ""
-      },
-      {
-        "title": "Good Juju | Sing-a-long |",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4016,
-        "error": ""
-      },
-      {
-        "title": "Lost in the Internet",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3519,
-        "error": ""
-      },
-      {
-        "title": "Kembe Comparing Sizes",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3701,
-        "error": ""
-      },
-      {
-        "title": "Gabby Globber (GG) Counts by 10s",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4134,
-        "error": ""
-      },
-      {
-        "title": "H3 Count it Up",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4234,
-        "error": ""
-      },
-      {
-        "title": "H3 Colors and Numbers",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3974,
-        "error": ""
-      },
-      {
-        "title": "Number Sense",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3607,
-        "error": ""
-      },
-      {
-        "title": "Number Lines",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4514,
-        "error": ""
-      },
-      {
-        "title": "Modeling Multiplication",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3338,
-        "error": ""
-      },
-      {
-        "title": "Math With Money",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3129,
-        "error": ""
-      },
-      {
-        "title": "Computation and Algebraic Thinking",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3443,
-        "error": ""
-      },
-      {
-        "title": "Comparing Fractions",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 2983,
-        "error": ""
-      },
-      {
-        "title": "Algebraic Thinking",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3307,
-        "error": ""
-      },
-      {
-        "title": "Adding Mixed Numbers",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3065,
-        "error": ""
-      },
-      {
-        "title": "5 Monkeys Lyric Video",
-        "section": "Numbers",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3874,
-        "error": ""
-      },
-      {
-        "title": "Black History Beats (BHB) MLK",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3790,
-        "error": ""
-      },
-      {
-        "title": "Black History Beats (BHB) Bessie Coleman",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4343,
-        "error": ""
-      },
-      {
-        "title": "Black History Beats (BHB) Jackie Robinson",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4145,
-        "error": ""
-      },
-      {
-        "title": "H3 ABC",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4479,
-        "error": ""
-      },
-      {
-        "title": "AlphaBots the Alphabet Part 2",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4394,
-        "error": ""
-      },
-      {
-        "title": "AlphaBots the Alphabet Part 1",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4227,
-        "error": ""
-      },
-      {
-        "title": "Kembe Sight Words Part 3",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3751,
-        "error": ""
-      },
-      {
-        "title": "Kembe Sight Words Part 2",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4371,
-        "error": ""
-      },
-      {
-        "title": "MFT ABC Song",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4736,
-        "error": ""
-      },
-      {
-        "title": "Malar's Big House Read-Along",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4324,
-        "error": ""
-      },
-      {
-        "title": "Chiu's Power Read-Along | ABCs | KingdomLand",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3749,
-        "error": ""
-      },
-      {
-        "title": "Alphabots Letter C",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3998,
-        "error": ""
-      },
-      {
-        "title": "AlphaBots Letter B",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3558,
-        "error": ""
-      },
-      {
-        "title": "AlphaBots Letter A",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3678,
-        "error": ""
-      },
-      {
-        "title": "Meera and Ameera",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4102,
-        "error": ""
-      },
-      {
-        "title": "Great Tidy up",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4074,
-        "error": ""
-      },
-      {
-        "title": "Brave Bora Motion Book",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4045,
-        "error": ""
-      },
-      {
-        "title": "Auntie Bois Gift Motion Book",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4209,
-        "error": ""
-      },
-      {
-        "title": "Alien In My House",
-        "section": "ABC",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4354,
-        "error": ""
-      },
-      {
-        "title": "Alphabots OO Song",
-        "section": "Fun Zone",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4389,
-        "error": ""
-      },
-      {
-        "title": "Go Get It",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4447,
-        "error": ""
-      },
-      {
-        "title": "Ballin | Sing-a-long",
-        "section": "Sing-a-long",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4027,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 4 David Vs Goliath Part 2",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 3960,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 3 David Vs Goliath Part 1",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4167,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 2 Moses Part 2",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4193,
-        "error": ""
-      },
-      {
-        "title": "Marvelous Light Episode 1 Moses Part 1",
-        "section": "Marvelous Light Series",
-        "page": "HOME",
-        "status": "PASS",
-        "loadTimeMs": 4320,
-        "error": ""
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-15T18:07:42.011Z",
     "total": 260,
     "passed": 260,
@@ -104495,6 +102405,2096 @@
         "page": "HOME",
         "status": "FAIL",
         "loadTimeMs": 1416,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-27T11:09:28.173Z",
+    "total": 260,
+    "passed": 0,
+    "failed": 260,
+    "timeouts": 0,
+    "avgLoadTimeMs": 1637,
+    "videos": [
+      {
+        "title": "Kids Black History: Mae Jemison",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1669,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F96b6bbde-74f4-4003-be1e-d29f2a991ff9%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Mary Jackson",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1600,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F7ce6cf5b-b3f2-4927-bd5a-bd1b5d44ee72%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Matthew Henson Arctic Explorer",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1547,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F6293082a-9e65-45f9-9190-9195975ce258%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: The Slowest Animals in Africa",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1613,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F44ada62b-1640-44ba-a3d2-1c4706104516%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Marine Big 5",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1728,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fdaab7014-c678-471b-9c20-951d48f741bb%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Dorothy Vaughan",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1561,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F1c444aa8-2167-45f8-a964-f9083a4e9ebf%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Garrett Morgan",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1610,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F72a71392-33de-4ac3-a5ed-a4451afd337c%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Guion Bluford",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1619,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fda6243f4-758a-4c9c-8ef4-f3d9b6f4615f%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Charles Henry Turner Zoologist",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1582,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fcd8a669e-6f9f-4c14-8b00-b290f9e46ad0%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Black Inventors",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1563,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F10b7ce35-ce68-478c-b7f3-6284c14fd6fd%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Black Female Inventors",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1594,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F4195fa3f-30b7-4239-ac3d-cbb7eaea3d03%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Black Poets",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1635,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F0885ba8f-e5e7-440e-96a4-30ff750338b8%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: Bessie Coleman",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1645,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F045118f5-349f-4fa4-b520-cd8f47c7f693%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Black History: African Kingdoms",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1668,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Kids Black History: Africa's Fastest Animals",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1595,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Ninja Listening Ninja",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1583,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Ninja Frustrated Ninja",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1681,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Ninja Anxious Ninja",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 2366,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Ninja Growth Ninja",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1552,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Ninja Calm Ninja",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1654,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Ninja Positive Ninja",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1634,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Ninja Feelings Ninja",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1657,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Give Me a Smile",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1574,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Jesus Loves Me This I Know",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1574,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words God Made The Fishes",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1638,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1662,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Soap Soap Soap",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1630,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Walking with Jesus",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1616,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words A Slave In Egypt",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1609,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Great Big God",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1561,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Hallelujah",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1656,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words I Am So Happy",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1649,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Poof!",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1646,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Season 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1638,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Music for Learn",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1674,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Music for Faith",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1655,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Season 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1574,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Little Flower & Little Soldier",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1626,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Inside Outside High And Low",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1552,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fdffca51f-8827-444d-b39a-69a7b6875859%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Peter, James and John In a Sailboat",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1613,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F379cba14-b7fc-49bc-be6f-4e682c550526%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Pillar Of Salt",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1627,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F666160d2-d53f-4784-b5ee-a053aa73040e%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Joshua Fought The Battle Of Jericho",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1699,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Faf2e8350-3937-4858-8f1b-bdbf6cd6f277%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Father Abraham",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1774,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fa80ef971-a819-4e72-91c8-688c120ab162%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Miriam Danced",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1669,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fa084e22e-c92d-4e34-943a-dc2150ed94ec%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Knock Knock Knock",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1652,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F5d542797-27f6-4888-9923-76d7f6a64ad0%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Hello",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1591,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fd78bd862-caac-43b7-a36c-9280796e1c78%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Arky Arky Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1585,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff238da1b-6b28-43b8-9068-89c86b83aab8%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Zacchaeus Was a Wee Little Man",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1603,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F22a66885-8ab7-4426-ab52-692ee3854239%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words He's Got the Whole World in His Hands",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1593,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F2849c166-fd7e-4ea6-91ce-787c40eb90eb%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Joy, Joy, Joy",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1800,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F1959145c-4fcb-4b2d-ba55-307095807a3c%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words God Is So Good",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1581,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F84e2b7b0-097c-42f2-a736-a42f3c412122%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words When The Spirit Of The Lord",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1620,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F51ca0541-f467-4f0c-8f5b-925d96b54a4d%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Oh How I Love Jesus",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1653,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fa376a3e3-328d-4dbd-87fc-5a0eefd31034%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Three Little Words Deep And Wide",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1601,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Little Crooked Man",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1614,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Happy Is the Home",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1627,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Three Little Words Every Move I Make",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1535,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible in Clay: Feeding 5,000",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1604,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Big History: Duke Ellington",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1607,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Big History: Madam CJ Walker",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1846,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible In Clay: The Burning Bush",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1633,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Big History: Ruby Bridges",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1628,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Spark Lab: Where Puddles Go",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1646,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Spark Lab: Why Towers Fall",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1578,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "AlphaBots Letter D",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1747,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Memory Man Episode 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1599,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible Trivia: Daniel and The Lions Den",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1637,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Big History: Jackie Robinson",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1637,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Night Time Prayer Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1625,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "God’s Creation: Eagles",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1574,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible Explained: The Walls of Jericho",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1590,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Bible Explained: Noah’s Ark",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1640,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Big History: Albert Einstein",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1792,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Joseph Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1728,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Daniel in the Den Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1615,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Bible Explained: The Joseph Story",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1641,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible Trivia: Noah and The Ark",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1573,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "God’s Creation: The Octopus",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1655,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Bible Explained: The Gospels",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1587,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fd00246ae-ce0b-4158-ab9e-89e799c84c21%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "God’s Creation: The Horse",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1589,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F98d31927-6ff8-4c4d-b506-caa289b62975%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "God’s Creation: The Giraffe",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1634,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fd4dc72da-697a-4868-af30-52534512cf2c%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Trailer",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1661,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fb35ad341-6926-4644-9fab-72ec46553dd2%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Season 1 Trailer",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1654,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fd61e32fe-1abf-4226-85df-6fe4959fa67f%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "God's Creation: Polar Bears",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1599,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fcc9ffad0-932c-4c78-ab65-a7a49f0fc7b3%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "God’s Creation: Penguins",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1672,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fba582624-7df9-453b-96c0-a47c12be0b94%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Gods Creation: Dolphins",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1617,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F2e73e7ca-d5d8-4bf3-a62c-976146e4fc04%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "What Jesus Does",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1749,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F2eef4a49-c0cc-40d6-bfcb-1190f7658307%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "The Miracle Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1642,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F3a993cce-7b32-485d-8a3e-d8d7ecf2e286%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "The Book of Exodus Explained",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1652,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff8f39b9a-921b-408a-9f1f-55d30998cad3%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "The Book Of Genesis Explained",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1575,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fba56b389-d4e8-4916-ac8a-9a4b7a04eb9b%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "How To Talk to Jesus",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1798,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff28325cf-2e02-46f1-b59e-7f7668f61f2f%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Jonah Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1589,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff254c5eb-683f-44a8-8549-21cb89e276c8%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Bible In Clay: Creation",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1629,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F74910684-c7fc-43c4-9848-6b56e92efa8e%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Animal Parade",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1646,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Dr. Martin Luther King Jr.",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1606,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Rosa Parks",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1645,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Count Some More",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1609,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Eagle",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1607,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Ocean",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1549,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Who is Jesus",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1613,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Birds Job",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1596,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Psalms 23",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1776,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Lion's Power",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1559,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Quick Math",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1562,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Little Lights Big God",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1603,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "God Loves Me",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1659,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Fish Shapes",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1587,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Elephant",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1632,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "The Bird With Courage",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1570,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible in Clay: The Fiery Furnace",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1610,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible In Clay: David and Goliath",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1578,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Bible in Clay: Daniel and The Lions Den",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1621,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "GREAT GOD",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1586,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Shape Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1569,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Behave In School",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1631,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Animal Groove",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1549,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "H3 Whoa Challenge",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1610,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "H3 Windshield",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1676,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F86d6a0a7-e639-4194-8806-c2ee81c56d6a%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Teacher",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1592,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fae8329d3-a352-40d3-8504-849c451d1b6e%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Smile Kids",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1654,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ffb08a001-9fbd-4ab5-8731-4f272eb66779%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Ring Around The Rosey",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1559,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F4c2d526f-5b6c-4a1e-bd4e-f4737acd37a3%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Focused And Ready To Learn",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1541,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F7dc61f58-c70a-43dd-a08d-c6c54685de1b%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Champion",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1638,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Febbc4628-14fa-429d-9a57-a34837dc5c59%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Bubble Head",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1606,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F986b7f31-1651-49a1-844a-f425dd5d27cb%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Born to Be Wild",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1675,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fa67e0f96-6278-4684-a586-04a1a0d4a387%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Little Light",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1648,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F6651775f-92b1-4154-959f-7bc567d23f72%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "He Loves Me",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1764,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F522acb5d-ea56-4719-8912-3490956465a6%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Stretching 5",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1604,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fc128f883-fd2c-4f72-87ee-091ed6ff4d7f%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Stretching 4",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1549,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F8f758903-51eb-4766-9862-7993e58141a3%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Stretching 3",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1656,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fc7cbac55-00db-4e83-8b9b-37bbccb898f5%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 Stretching 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1544,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fa9e12c6a-0f54-433e-9475-aff2f3fc425d%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Wake Up Kid",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1622,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F87bc81c7-fa6d-4f5a-9c49-4ef0e1cd5c88%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Fire Safety School Drills",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1595,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Joy of Learning",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1578,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Learning is Fun",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1634,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Easter Episode",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1636,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 9 Meet Jesus Part 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1666,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 8 Meet Jesus Part 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1611,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 7 Noah Part 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1655,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 6 Noah Part 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1535,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Christmas Episode",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1625,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 5 Three Hebrew Boys",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1559,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Musical Chairs",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1596,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "12th Street",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1534,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Transformations",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1646,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 12 Jonah and the Whale",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1644,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 11 Jonah and the Whale",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1582,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 20 Paul and Saul",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1676,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Easter",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1588,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Jesus Miracle",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1554,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "John the Baptist",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1635,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 13 Daniel and The Lions Den",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1631,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Kembe Sight Words Part 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 2258,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Measure Area and Volume",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1972,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Strut Your Stuff",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1550,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Music Video",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1590,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Gabby Galactic Fire Cats Safety",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1932,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fchild-profile-selection)"
+      },
+      {
+        "title": "Gabby Action Short",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1617,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F4cf1046b-bcdf-4107-ac19-5cf499782419%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kembe Tries Playing",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1579,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F5b1e082f-97d0-4c7a-8541-bcfa36d034c6%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Unicatz Count to 20",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1568,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F9cf8562f-9214-4f34-8b64-4ac1e8aed89c%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Gabby Globber (GG) Counting by 5s and 10s",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1617,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff6a510dd-d13f-45d5-a85b-56b8f7873e50%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Gabby Globber (GG) Counts by 5s",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1545,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fc87012b5-2144-4493-ae0c-6adfb46b4957%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Grandpa Moses",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1525,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ffbaf7c54-b693-4a83-8f60-a55a1f5f42e5%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Grandpa David",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1563,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fb2367430-3e5c-402c-84ea-9a9b8c8a2efa%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Grandpa Hebrew Brothers",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1678,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fa267a5c5-93d7-49c2-972b-fb426033a521%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light A Rotten Day: Finding Joy in God",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1668,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F5e7991d1-56fe-47c7-a610-44d1bdd9b713%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Grandpa 10 Commandments",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1597,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F2cb183fc-ce48-4244-9fa0-18a7e2e139ca%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 5 Vowels",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1572,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fc3e380b8-57ea-4094-b312-7186b4182477%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Unicatz Alphabet Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1736,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F866ae349-9baf-4757-aa17-39247e8a4222%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Disagreement of Occupations | ABCs",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1555,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fa4e15e08-63a5-4021-b2fe-dc6a01ffd3cd%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Gabby Globber (GG) Planets",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1633,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F2fa58b4d-d8bb-440f-977e-4966b437fbe0%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "12th Street Counting By 3s",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1671,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "12th Street Counting By 2s",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1600,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "12th Street Counting by 2s and 3s",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1633,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Kembe Water Cycles",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1636,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Kembe How Money Works",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1661,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Wiggle",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1663,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Row Your Boat",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1618,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Mary Had a Little Lamb",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1626,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Ini Mini Miny Mo",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1621,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Clap Your Hands",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1539,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Basketball",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1765,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Baby Shark",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1636,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Believe",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1610,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Affirmation",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1649,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Pause Dance",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1634,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Cross the Road",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1651,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Sound it Out",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1572,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "School time Litty",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1666,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Rain Rain Go Away",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1656,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Mr. Prather Days of the Week",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1629,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Make it Out",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1670,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Mental Health and God",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1618,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Down In My Heart",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 2074,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Love",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1616,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Faithfulness",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1599,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ffee8eb1b-ec50-48e9-9b12-5cafb197a3a9%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Goodness",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1669,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F64e95279-c998-41d5-9488-b95fca9d672b%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Gentleness",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1582,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F67b07475-78a7-4515-a23a-bd39e36b3235%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Introduction Bible Fruits of Virtue",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1654,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F49123b8f-66c7-4555-a2a9-2e9ee20f9c33%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "In His Hand",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1656,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F1430c542-bb99-4b58-99e7-128b1030fb06%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Moses",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1700,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F1d3177fe-7046-4d74-ba2c-edc330f2b313%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 19 Paul and Saul",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1601,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F1760b966-7558-45c3-89bd-8826a716f0ed%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 17 Zacchaeus",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1568,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fbb3ff059-4e31-4895-85a6-e5808e87067c%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 16 Adam and Eve",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1727,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F947510c6-4115-4719-9c12-0fb244d39e3a%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 15 Creation",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1605,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F1f34576d-c7af-4cae-b9be-258d97aa4c91%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Marvelous Light Season 2 Episode 14 Daniel and The Lions Den",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1679,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F2734beba-d3b4-4a5c-afdf-b3785d105269%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Noah",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1593,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F72c7e315-206d-4443-a4fb-ec171f5e3824%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kids Just Want to Have Fun",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1573,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff298f79f-d99f-41bb-9814-edc331bfe9ec%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Ice Cream Truck",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1615,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fcd00ba8a-4ace-440e-9e25-4e03d0160387%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Mr. Prather Days and Months",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1885,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F200efedf-c802-4fd8-ab28-faffbe5d4cc3%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Mr. Prather Opposites",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1568,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "MFT Loopty Loo",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1620,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "MFT Colors of the Rainbow",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1617,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Unicatz Homie Big Surprise",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1642,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "I'm a Princess | Sing-a-long",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1628,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "I want to See My Friends | Sing-a-long",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1679,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Great | Sing-a-long",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1660,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Grandmama | Sing-a-long",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1624,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Good Vibes | Sing-a-long",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1672,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Good Juju | Sing-a-long |",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1577,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Lost in the Internet",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1540,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Kembe Comparing Sizes",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1631,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Gabby Globber (GG) Counts by 10s",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1626,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "H3 Count it Up",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1691,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "H3 Colors and Numbers",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1676,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Number Sense",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1629,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Number Lines",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1696,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Modeling Multiplication",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1664,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Math With Money",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1620,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Computation and Algebraic Thinking",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1670,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Comparing Fractions",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1595,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Algebraic Thinking",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1587,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Adding Mixed Numbers",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1595,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "5 Monkeys Lyric Video",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1638,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Black History Beats (BHB) MLK",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1649,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Black History Beats (BHB) Bessie Coleman",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1623,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff61a23eb-c690-4283-9311-5e9a574e1be1%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Black History Beats (BHB) Jackie Robinson",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1564,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F5ed8064b-e9d5-4e5b-bb86-bb795e2b1c7a%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "H3 ABC",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1672,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F409f00e2-5336-4ec8-8b9e-e8fef82cfdef%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "AlphaBots the Alphabet Part 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1608,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F8650e80f-132c-4cd1-a562-9317a91a05c0%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "AlphaBots the Alphabet Part 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1837,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fe9635d39-19b0-42db-9be6-11bc1defd3ed%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kembe Sight Words Part 3",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1619,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F4d3b7355-6d2d-4535-bbca-4c73a66f81de%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Kembe Sight Words Part 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1582,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F6e33429c-f079-4e86-bd8d-af6a97e8be3a%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "MFT ABC Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1654,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F9ae01ae1-ec60-4b68-8237-1b8484837d7f%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Malar's Big House Read-Along",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1639,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F6884d622-637e-4168-a1a0-c6d2c02aad06%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Chiu's Power Read-Along | ABCs | KingdomLand",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1638,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F899e5572-e6df-4dcd-8263-ceca77877975%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Alphabots Letter C",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1609,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Fdbb4afee-fe54-4c86-b571-27675b27e4e8%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "AlphaBots Letter B",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1587,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F5e64fb0f-97d7-4b95-98f6-7fea53e33dfd%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "AlphaBots Letter A",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1578,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F3f8139b3-f895-4228-98ac-be010862d8ab%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Meera and Ameera",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1602,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2F91b9c45f-1472-4794-a534-14ccda5d750f%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Great Tidy up",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1596,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/privacy-agreement?next=%2Fwatch%2Ff0c9560b-17d8-45a5-a87b-1b89082f9705%3Ffrom%3Dhome)"
+      },
+      {
+        "title": "Brave Bora Motion Book",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1685,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Auntie Bois Gift Motion Book",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1654,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Alien In My House",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1649,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Alphabots OO Song",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1631,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Go Get It",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1752,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Ballin | Sing-a-long",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1645,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 4 David Vs Goliath Part 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1653,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 3 David Vs Goliath Part 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1624,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 2 Moses Part 2",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1644,
+        "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
+      },
+      {
+        "title": "Marvelous Light Episode 1 Moses Part 1",
+        "section": "",
+        "page": "HOME",
+        "status": "FAIL",
+        "loadTimeMs": 1643,
         "error": "Did not land on /watch/ (got https://go.kingdomlandkids.com/child-profile-selection)"
       }
     ]
