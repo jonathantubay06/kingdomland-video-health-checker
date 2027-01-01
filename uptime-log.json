@@ -5558,5 +5558,13 @@
     "failed": 260,
     "timeouts": 0,
     "outage": false
+  },
+  {
+    "timestamp": "2027-01-01T22:03:34.468Z",
+    "total": 260,
+    "passed": 0,
+    "failed": 260,
+    "timeouts": 0,
+    "outage": false
   }
 ]
